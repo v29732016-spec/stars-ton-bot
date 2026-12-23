@@ -83,11 +83,11 @@ async def init_db():
             await db.executemany(
                 "INSERT INTO packages (stars, price_ton) VALUES (?, ?)",
                 [
-                    (50, 0.5),
-                    (100, 0.9),
-                    (250, 2.0),
-                    (500, 3.8),
-                    (1000, 7.5),
+                    (50, 1.0),
+                    (100, 2.0),
+                    (250, 5.0),
+                    (500, 10.0),
+                    (1000, 20.0),
                 ]
             )
             await db.commit()
